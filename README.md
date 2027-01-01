@@ -4,9 +4,9 @@
 
 AI reads supplier invoices. Plain code checks them. A person makes the final decision.
 
-| Demo video | Documents |
+| Demo video |
 |---|---|
-| [Watch the demo](PASTE_VIDEO_LINK) | [Project documents](PASTE_DOCS_LINK) |
+| [Watch the demo](https://drive.google.com/file/d/16Qn3339sFivKmWaeyaMP_D2myWgNm1lW/view?usp=drivesdk) |
 
 **Stack:** Python, FastAPI, SQLite, Gemini API, plain HTML/CSS/JavaScript
 
