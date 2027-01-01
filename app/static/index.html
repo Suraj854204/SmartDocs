@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Review Desk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark" aria-hidden="true">✓</span> Invoice Review Desk</div>
+  <button id="ai" class="ai" type="button" title="Click to test Gemini">Checking AI</button>
+  <label class="who">Clerk <input id="actor" placeholder="Your name" autocomplete="name"></label>
+  <a class="button ghost" href="api/export.csv">Export approved</a>
+</header>
+
+<main>
+  <aside>
+    <label id="drop" class="drop">
+      <input id="file" type="file" accept="application/pdf,image/png,image/jpeg" multiple>
+      <strong>Add invoices</strong>
+      <span>Drop PDF, PNG or JPEG here, or click</span>
+    </label>
+    <div id="busy" class="busy" role="status" hidden></div>
+    <div id="tiles" class="tiles"></div>
+    <input id="search" type="search" placeholder="Search supplier or number" aria-label="Search">
+    <ul id="queue" class="queue"></ul>
+  </aside>
+
+  <section id="detail" class="detail">
+    <div class="empty">Choose an invoice from the queue, or add one.</div>
+  </section>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

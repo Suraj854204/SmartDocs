@@ -1,0 +1,37 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Musi Catering Services",
+  "vendor_tax_id": null,
+  "invoice_number": null,
+  "purchase_order": null,
+  "invoice_date": "2026-12-21",
+  "invoice_date_printed": "21 December 2026",
+  "due_date": null,
+  "due_date_printed": null,
+  "currency": "INR",
+  "subtotal": "10800.00",
+  "discount": null,
+  "adjustment": null,
+  "total": "11340.00",
+  "bank_account": "445566778899",
+  "taxes": [
+    {
+      "label": "CGST 2.5%",
+      "amount": "270.00"
+    },
+    {
+      "label": "SGST 2.5%",
+      "amount": "270.00"
+    }
+  ],
+  "line_items": [
+    {
+      "description": "Working lunch",
+      "quantity": "60",
+      "unit_price": "180.00",
+      "amount": "10800.00"
+    }
+  ],
+  "confidence": {},
+  "warnings": []
+}

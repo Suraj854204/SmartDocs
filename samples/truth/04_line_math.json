@@ -1,0 +1,37 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Charminar Plumbing Works",
+  "vendor_tax_id": null,
+  "invoice_number": "CPW-1207",
+  "purchase_order": null,
+  "invoice_date": "2026-12-03",
+  "invoice_date_printed": "3 December 2026",
+  "due_date": null,
+  "due_date_printed": null,
+  "currency": "INR",
+  "subtotal": "9900.00",
+  "discount": null,
+  "adjustment": null,
+  "total": "11682.00",
+  "bank_account": "3344556677",
+  "taxes": [
+    {
+      "label": "CGST 9%",
+      "amount": "891.00"
+    },
+    {
+      "label": "SGST 9%",
+      "amount": "891.00"
+    }
+  ],
+  "line_items": [
+    {
+      "description": "PVC pipe 4 inch",
+      "quantity": "30",
+      "unit_price": "310.00",
+      "amount": "9900.00"
+    }
+  ],
+  "confidence": {},
+  "warnings": []
+}

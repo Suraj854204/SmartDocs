@@ -1,0 +1,43 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Godavari Electricals",
+  "vendor_tax_id": null,
+  "invoice_number": "GE-882",
+  "purchase_order": null,
+  "invoice_date": "2026-12-09",
+  "invoice_date_printed": "9 December 2026",
+  "due_date": null,
+  "due_date_printed": null,
+  "currency": "INR",
+  "subtotal": "15300.00",
+  "discount": null,
+  "adjustment": null,
+  "total": "18504.00",
+  "bank_account": "918020011223",
+  "taxes": [
+    {
+      "label": "CGST 9%",
+      "amount": "1377.00"
+    },
+    {
+      "label": "SGST 9%",
+      "amount": "1377.00"
+    }
+  ],
+  "line_items": [
+    {
+      "description": "LED tube fitting",
+      "quantity": "25",
+      "unit_price": "420.00",
+      "amount": "10500.00"
+    },
+    {
+      "description": "Installation labour",
+      "quantity": "8",
+      "unit_price": "600.00",
+      "amount": "4800.00"
+    }
+  ],
+  "confidence": {},
+  "warnings": []
+}

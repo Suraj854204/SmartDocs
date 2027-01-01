@@ -1,0 +1,43 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Lakshmi Stationers Pvt Ltd",
+  "vendor_tax_id": null,
+  "invoice_number": "LS/2026/0412",
+  "purchase_order": null,
+  "invoice_date": "2026-12-14",
+  "invoice_date_printed": "14 December 2026",
+  "due_date": "2027-01-13",
+  "due_date_printed": "13 January 2027",
+  "currency": "INR",
+  "subtotal": "32100.00",
+  "discount": null,
+  "adjustment": null,
+  "total": "37878.00",
+  "bank_account": "50100223344556",
+  "taxes": [
+    {
+      "label": "CGST 9%",
+      "amount": "2889.00"
+    },
+    {
+      "label": "SGST 9%",
+      "amount": "2889.00"
+    }
+  ],
+  "line_items": [
+    {
+      "description": "A4 paper ream",
+      "quantity": "40",
+      "unit_price": "285.00",
+      "amount": "11400.00"
+    },
+    {
+      "description": "Toner cartridge",
+      "quantity": "6",
+      "unit_price": "3450.00",
+      "amount": "20700.00"
+    }
+  ],
+  "confidence": {},
+  "warnings": []
+}

@@ -1,0 +1,28 @@
+{
+  "document_type": "statement",
+  "vendor_name": "Godavari Electricals",
+  "vendor_tax_id": null,
+  "invoice_number": "STMT-DEC",
+  "purchase_order": null,
+  "invoice_date": "2026-12-31",
+  "invoice_date_printed": "31 December 2026",
+  "due_date": null,
+  "due_date_printed": null,
+  "currency": "INR",
+  "subtotal": "18504.00",
+  "discount": null,
+  "adjustment": null,
+  "total": "18504.00",
+  "bank_account": "918020011223",
+  "taxes": [],
+  "line_items": [
+    {
+      "description": "Balance carried forward",
+      "quantity": "1",
+      "unit_price": "18504.00",
+      "amount": "18504.00"
+    }
+  ],
+  "confidence": {},
+  "warnings": []
+}

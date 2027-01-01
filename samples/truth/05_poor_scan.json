@@ -1,0 +1,43 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Deccan Garden Supplies",
+  "vendor_tax_id": null,
+  "invoice_number": "DGS-0093",
+  "purchase_order": null,
+  "invoice_date": "2026-11-18",
+  "invoice_date_printed": "18 November 2026",
+  "due_date": null,
+  "due_date_printed": null,
+  "currency": "INR",
+  "subtotal": "14350.00",
+  "discount": null,
+  "adjustment": null,
+  "total": "15067.50",
+  "bank_account": "601010998877",
+  "taxes": [
+    {
+      "label": "CGST 2.5%",
+      "amount": "358.75"
+    },
+    {
+      "label": "SGST 2.5%",
+      "amount": "358.75"
+    }
+  ],
+  "line_items": [
+    {
+      "description": "Saplings",
+      "quantity": "150",
+      "unit_price": "45.00",
+      "amount": "6750.00"
+    },
+    {
+      "description": "Compost bag",
+      "quantity": "20",
+      "unit_price": "380.00",
+      "amount": "7600.00"
+    }
+  ],
+  "confidence": {},
+  "warnings": []
+}
